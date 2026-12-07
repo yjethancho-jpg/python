@@ -1,0 +1,5 @@
+print("hello")
+print("welcome to the world of coding")
+print(987+456)
+print(91*12)
+print(987-670)

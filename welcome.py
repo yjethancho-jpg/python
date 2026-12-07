@@ -1,0 +1,5 @@
+print("welcome to the world of programming!")
+print(89)
+print("Hello Python \n")
+print("hello",5)
+print(76-90)
